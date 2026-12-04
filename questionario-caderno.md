@@ -23,44 +23,48 @@ Dê uma nota de 0 a 3 para cada tema e diga por quê, em 1 ou 2 frases.
 **A1. Método e processo.** O projeto usa o modelo híbrido: marcos e plano (I1, I2, I3, defesa),
 quadro Kanban e releases. Está em `docs/gestao/modelo-de-desenvolvimento.md`.
 Você conseguiria explicar por que é híbrido, e não só ágil ou só plano?
-- Nota:
-- Por quê:
+- Nota: 2
+- Por quê: Consigo explicar o modelo híbrido, que combina planejamento e prazos definidos com práticas ágeis, como o Kanban.
 
 **A2. Requisitos e rastreabilidade.** Histórias de usuário com prioridade MoSCoW e a matriz que
 liga requisito, código e teste.
 Você conseguiria mostrar como um requisito chega até o teste que o protege?
-- Nota:
-- Por quê:
+- Nota: 2
+- Por quê: Consigo explicar a priorização dos requisitos pelo MoSCoW e a relação entre requisitos, código e testes.
 
 **A3. Projeto e arquitetura.** React + Flask + IA em 2 etapas (ADR-001 e ADR-002). Você decidiu o
 encaixe da máquina (issue #42).
 Você conseguiria explicar como as partes do sistema conversam?
-- Nota:
-- Por quê:
+- Nota: 0
+- Por quê: Ainda não tenho domínio suficiente sobre a arquitetura do sistema e o funcionamento da IA.
 
 **A4. Implementação e Git.** Branches `develop` e `main`, commits, PRs. Você já tem commits e abriu
 o PR #59.
 Você sabe explicar o caminho de uma mudança até a `main`?
-- Nota:
-- Por quê:
+- Nota: 1
+- Por quê: Entendo o funcionamento das branches, commits e pull requests e já utilizei essas ferramentas no projeto.
 
 **A5. Qualidade e testes.** pytest, Vitest, pipeline no GitHub Actions, defeitos como issues (#61 a
 #65).
 Você sabe explicar o que um teste automático protege e onde ele roda?
-- Nota:
-- Por quê:
+- Nota: 2
+- Por quê: Entendo a função dos testes automatizados e das heurísticas de Nielsen na qualidade do software.
 
 **A6. Ambiente e integração contínua.** `requirements.txt`, `Dockerfile` (seu commit), pipeline.
 Você sabe explicar para que serve o Docker no projeto?
-- Nota:
-- Por quê:
+- Nota: 0
+- Por quê: Não sei.
 
 **A7. Síntese**
 - Em que tema você se sente mais segura? Que prova você mostraria?
 - Qual tema você precisa estudar mais até 07/12?
 - O que você vai fazer para melhorar nesse tema, e até quando?
 
----
+---Tema em que me sinto mais segura: qualidade e testes, principalmente as heurísticas de Nielsen. Posso apresentar a avaliação de usabilidade do site, após documentá-la.
+
+Tema que preciso estudar mais: projeto e arquitetura.
+
+Plano de melhoria: revisar o funcionamento e a comunicação entre os componentes do sistema até 06/12.
 
 ### B. Ficha 9: acordo da dupla (`docs/caderno/ficha-09-acordo.md`)
 
